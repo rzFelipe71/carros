@@ -1,0 +1,92 @@
+.titulo1{
+
+    color: rgb(255, 248, 251);
+    text-align: center;
+    background-color: rgb(9, 11, 77);
+    @import url('https://fonts.googleapis.com/css2?family=Fjalla+One&family=Saira:ital,wght@0,100..900;1,100..900&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
+
+}
+
+.sub1{
+
+    text-align: center;
+    @import url('https://fonts.googleapis.com/css2?family=Saira:ital,wght@0,100..900;1,100..900&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
+    
+}
+.container-iframe{
+
+    border: 500px  blue
+
+    display flex;
+   justify-content: center;
+    
+}
+
+.camaro{
+
+    img{
+       position:static ;
+       
+        top: 80px;          
+        left: -600px;        
+
+    }    
+
+}
+
+
+.impala{
+
+    img{
+       position:static ;
+       
+        top: 80px;          
+        left: -600px;        
+
+    }    
+
+}
+.mustang{
+
+    img{
+       position:static ;
+       
+        top: 80px;          
+        left: -600px;        
+
+    }    
+
+}
+.r32{
+
+    img{
+       position:static ;
+       
+        top: 80px;          
+        left: -600px;        
+
+    }    
+
+}
+.subaru{
+
+    img{
+       position:static ;
+       
+        top: 80px;          
+        left: -600px;        
+
+    }    
+
+}
+hr {
+    display: flex;
+    justify-content: center;
+
+    border: 0;
+    height: 4px;
+    background: linear-gradient(to right, #ff7e5f, #001ec5);
+    margin: 20px auto;
+  }
+  
+

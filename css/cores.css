@@ -1,0 +1,18 @@
+.mustang{
+    background: linear-gradient(to right, #a0a0a0, #f1f1f1, #b3c1d8);
+}
+.camaro{
+     
+    background: linear-gradient(to right, #c2e447, #dadada, #b9c928);
+  }
+  
+  .impala{
+    background: linear-gradient(to right, #0051ff, #ebebeb, #102750);
+}
+.r32{
+
+    background: linear-gradient(to right, #ff4800, #d44e4e, #770000);
+}
+.subaru{
+    background: linear-gradient(to right, #0051ff, #ebebeb, #0048e4);
+}
